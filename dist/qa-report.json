@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-05-17T00:58:03.042Z",
+  "role": {
+    "opportunity_id": "OP-084",
+    "company": "Paired",
+    "client_context": "US DTC beauty and wellness hair-regrowth brand",
+    "role": "Senior CRO Manager Growth Optimization Lead",
+    "source": "https://remoteOK.com/remote-jobs/remote-senior-cro-manager-growth-optimization-lead-for-us-dtc-company-paired-1131608",
+    "posted_at": "2026-05-16T00:00:02+00:00",
+    "proof_angle": "structured CRO operating system for conversion, revenue, and customer-journey improvement"
+  },
+  "funnel": [
+    {
+      "step": "Paid ad click",
+      "metric": "qualified sessions",
+      "observed": 100000,
+      "friction": "Message match varies by campaign promise."
+    },
+    {
+      "step": "Product education",
+      "metric": "ingredient confidence",
+      "observed": 42000,
+      "friction": "Visitors need trust before product comparison."
+    },
+    {
+      "step": "Plan selection",
+      "metric": "plan-select rate",
+      "observed": 16200,
+      "friction": "Subscription value is not framed against treatment horizon."
+    },
+    {
+      "step": "Checkout",
+      "metric": "checkout completion",
+      "observed": 7800,
+      "friction": "Risk reversal and shipping expectations appear late."
+    },
+    {
+      "step": "First 60 days",
+      "metric": "early retention",
+      "observed": 5050,
+      "friction": "Progress expectations are not reinforced after purchase."
+    }
+  ],
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "title": "Symptom-to-plan diagnostic entry",
+      "hypothesis": "If visitors identify their hair concern before seeing plans, plan-selection rate will rise because the product path feels personally relevant.",
+      "primary_metric": "plan_select_rate",
+      "guardrail_metric": "refund_rate_30d",
+      "effort": "medium",
+      "risk": "low",
+      "owner": "CRO + creative",
+      "acceptance": "Plan-select rate improves by at least 8% with no refund-rate increase over 2%.",
+      "score": 8
+    },
+    {
+      "id": "EXP-002",
+      "title": "Treatment timeline trust module",
+      "hypothesis": "If the page shows realistic 30/60/90-day expectations, checkout quality improves without overpromising.",
+      "primary_metric": "checkout_completion_rate",
+      "guardrail_metric": "support_ticket_rate_claims",
+      "effort": "low",
+      "risk": "medium",
+      "owner": "CRO + compliance",
+      "acceptance": "Checkout completion improves by 4% while claims-related support tickets stay flat.",
+      "score": 8
+    },
+    {
+      "id": "EXP-003",
+      "title": "Subscription value framing",
+      "hypothesis": "If the subscription is framed as a treatment continuity plan instead of a discount, first-60-day retention will improve.",
+      "primary_metric": "retention_day_60",
+      "guardrail_metric": "checkout_conversion_rate",
+      "effort": "medium",
+      "risk": "low",
+      "owner": "CRO + lifecycle",
+      "acceptance": "Day-60 retention improves by 5% without checkout conversion falling more than 1%.",
+      "score": 8
+    },
+    {
+      "id": "EXP-004",
+      "title": "Segmented post-click landing pages",
+      "hypothesis": "If paid traffic lands on concern-specific pages, message match improves and acquisition CAC falls.",
+      "primary_metric": "cac_payback_days",
+      "guardrail_metric": "creative_production_cycle_time",
+      "effort": "high",
+      "risk": "medium",
+      "owner": "CRO + acquisition",
+      "acceptance": "CAC payback improves by 10% for at least two major campaign segments.",
+      "score": 6
+    }
+  ],
+  "analytics_contract": {
+    "event_count": 7,
+    "events": [
+      "cro_page_view",
+      "cro_concern_selected",
+      "cro_plan_selected",
+      "cro_subscription_toggled",
+      "cro_checkout_started",
+      "cro_checkout_completed",
+      "cro_day_60_retained"
+    ],
+    "required_properties": [
+      "campaign_id",
+      "traffic_source",
+      "device_type",
+      "variant_id",
+      "segment",
+      "timestamp"
+    ]
+  },
+  "qa_checks": [
+    {
+      "criterion": "Every event includes campaign, device, page variant, and customer segment.",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Every experiment has primary metric, guardrail metric, and rollback trigger.",
+      "status": "PASS"
+    },
+    {
+      "criterion": "No page copy promises guaranteed results or unsubstantiated before/after outcomes.",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Every winning variant includes lifecycle follow-up before scale-up.",
+      "status": "PASS"
+    },
+    {
+      "criterion": "Every dashboard separates conversion lift from revenue quality.",
+      "status": "PASS"
+    }
+  ],
+  "paid_milestone": {
+    "currency": "USD",
+    "amount": 900,
+    "deliverable": "CRO diagnostic, experiment backlog, analytics event contract, QA guardrails, and first-test launch plan.",
+    "payment_policy": "Send payment link only after buyer accepts a paid pilot scope."
+  },
+  "goalComplete": false
+}

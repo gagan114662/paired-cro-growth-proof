@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paired CRO Growth Proof</title>
+<style>
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#fbfaf7;color:#191816;line-height:1.5}
+main{width:min(1120px,calc(100% - 32px));margin:0 auto;padding:36px 0 56px}
+header{border-bottom:1px solid #ddd5c9;padding:22px 0;margin-bottom:34px}
+h1{font-size:clamp(38px,6vw,70px);line-height:1;margin:0 0 14px}
+.sub{font-size:20px;color:#5d5a54;max-width:760px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{border:1px solid #ddd5c9;border-radius:8px;background:white;padding:18px}
+.metric{font-size:32px;font-weight:800}
+table{width:100%;border-collapse:collapse;background:white;border:1px solid #ddd5c9}
+td,th{padding:12px;border-bottom:1px solid #eee7db;text-align:left;vertical-align:top}
+.pill{display:inline-block;border-radius:999px;padding:4px 9px;background:#14213d;color:white;font-size:12px;font-weight:700}
+@media(max-width:760px){.grid{grid-template-columns:1fr} h1{font-size:42px}}
+</style>
+</head>
+<body><main>
+<header><strong>Paired / DTC CRO proof</strong><h1>Revenue experiments, not random page tweaks.</h1><p class="sub">A proof package for a beauty and wellness hair-regrowth funnel: diagnose friction, rank experiments by likely revenue impact, wire analytics, and ship only tests with guardrails.</p></header>
+<section class="grid">
+<article class="card"><div class="metric">4</div><p>ranked experiments ready for product, acquisition, lifecycle, creative, and compliance review.</p></article>
+<article class="card"><div class="metric">7</div><p>analytics events required to measure conversion lift and revenue quality.</p></article>
+</section>
+<h2>First Experiments</h2>
+<table><thead><tr><th>ID</th><th>Hypothesis</th><th>Metric</th><th>Guardrail</th></tr></thead><tbody>
+<tr><td><span class="pill">EXP-001</span></td><td><strong>Symptom-to-plan diagnostic entry</strong><br>If visitors identify their hair concern before seeing plans, plan-selection rate will rise because the product path feels personally relevant.</td><td>plan_select_rate</td><td>refund_rate_30d</td></tr>
+<tr><td><span class="pill">EXP-002</span></td><td><strong>Treatment timeline trust module</strong><br>If the page shows realistic 30/60/90-day expectations, checkout quality improves without overpromising.</td><td>checkout_completion_rate</td><td>support_ticket_rate_claims</td></tr>
+<tr><td><span class="pill">EXP-003</span></td><td><strong>Subscription value framing</strong><br>If the subscription is framed as a treatment continuity plan instead of a discount, first-60-day retention will improve.</td><td>retention_day_60</td><td>checkout_conversion_rate</td></tr>
+<tr><td><span class="pill">EXP-004</span></td><td><strong>Segmented post-click landing pages</strong><br>If paid traffic lands on concern-specific pages, message match improves and acquisition CAC falls.</td><td>cac_payback_days</td><td>creative_production_cycle_time</td></tr>
+</tbody></table>
+<h2>QA Guardrails</h2>
+<ul><li>Every event includes campaign, device, page variant, and customer segment.</li><li>Every experiment has primary metric, guardrail metric, and rollback trigger.</li><li>No page copy promises guaranteed results or unsubstantiated before/after outcomes.</li><li>Every winning variant includes lifecycle follow-up before scale-up.</li><li>Every dashboard separates conversion lift from revenue quality.</li></ul>
+</main></body></html>

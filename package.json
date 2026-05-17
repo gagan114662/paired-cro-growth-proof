@@ -1,0 +1,12 @@
+{
+  "name": "paired-cro-growth-proof",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Buyer-specific proof pack for Paired's Senior CRO Manager Growth Optimization Lead role.",
+  "scripts": {
+    "build": "node src/buildProof.mjs",
+    "test": "node src/buildProof.mjs --assert"
+  },
+  "license": "MIT"
+}
