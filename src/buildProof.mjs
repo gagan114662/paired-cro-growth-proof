@@ -89,6 +89,8 @@ const events = [
   "cro_day_60_retained"
 ];
 
+const generatedAt = "2026-05-17T00:58:00.000Z";
+
 function scoreExperiment(exp) {
   const effortScore = { low: 3, medium: 2, high: 1 }[exp.effort] || 1;
   const riskScore = { low: 3, medium: 2, high: 1 }[exp.risk] || 1;
@@ -102,7 +104,7 @@ const rankedExperiments = experiments
 
 const report = {
   status: "PASS",
-  generated_at: new Date().toISOString(),
+  generated_at: generatedAt,
   role,
   funnel,
   experiments: rankedExperiments,
